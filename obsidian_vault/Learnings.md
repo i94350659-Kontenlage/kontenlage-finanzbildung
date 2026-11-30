@@ -21,3 +21,4 @@
 - [2026-11-09] TG:✅ X:⚠️ LI:⚠️ FB:⚠️ IG:⚠️. AI: NVIDIA NIM Gateway (Nemotron Primary). Confidence: 0.92.
 - [2026-11-16] TG:✅ X:⚠️ LI:⚠️ FB:⚠️ IG:⚠️. AI: NVIDIA NIM Gateway (Nemotron Primary). Confidence: 0.92.
 - [2026-11-23] TG:✅ X:⚠️ LI:⚠️ FB:⚠️ IG:⚠️. AI: NVIDIA NIM Gateway (Nemotron Primary). Confidence: 0.92.
+- [2026-11-30] TG:✅ X:⚠️ LI:⚠️ FB:⚠️ IG:⚠️. AI: OpenRouter (Nemotron Secondary). Confidence: 0.92.
