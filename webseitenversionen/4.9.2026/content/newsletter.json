@@ -1,8 +1,52 @@
 {
   "$comment": "Freie Ausgaben des Kontolage-Newsletters. Single Source of Truth für SEO: /newsletter, /newsletter/:slug, Sitemap und Prerender lesen diese Datei. Gesperrte Ausgaben (tier pro/executive) stehen NICHT hier, sondern ausschließlich in der Supabase-Tabelle newsletter_issues — sonst läge der bezahlte Text im öffentlichen Bundle. Pflege: Skill kontolage-newsletter-editor, Prüfung: tools/newsletter-lint.mjs.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "disclaimer": "Die bereitgestellten Inhalte dienen ausschließlich der allgemeinen Finanzbildung gemäß § 2 Abs. 8 Nr. 10 WpHG. Sie stellen keine individuelle Anlageberatung, keine Steuerberatung und keine Rechtsberatung dar.",
   "issues": [
+    {
+      "slug": "krypto-steuerliche-behandlung-bmf-haltefrist-2026-12-05-1175",
+      "title": "Kryptowährungen im Steuerrecht 2026: Haltefrist nach § 23 EStG und MiCA-Regeln",
+      "category": "Krypto & Digital Assets",
+      "description": "Steuerliche Behandlung von Bitcoin und Digital Assets: Jahresfrist nach § 23 Abs. 1 Satz 1 Nr. 2 EStG, 1.000 € Freigrenze und EuGH-Rechtsprechung.",
+      "teaser": "Gewinne aus dem Verkauf von Krypto-Assets bleiben nach 365 Tagen Haltedauer steuerfrei. Wir beleuchten die exakten Nachweispflichten nach FIFO-Methode.",
+      "published": "2026-12-05",
+      "asOf": "2026-12-05",
+      "readTime": "4 Min.",
+      "tier": "free",
+      "author": "Hermes Redaktion",
+      "sections": [
+        {
+          "heading": "1. Private Veräußerungsgeschäfte (§ 23 Abs. 1 Nr. 2 EStG)",
+          "body": "Verkäufe von Krypto-Assets innerhalb der einjährigen Spekulationsfrist unterliegen dem persönlichen Einkommensteuersatz (bis 45 % zzgl. SolZ). Ab dem 366. Tag nach dem Anschaffungszeitpunkt ist der gesamte realisierte Gewinn steuerfrei."
+        },
+        {
+          "heading": "2. Nachweisführung nach BMF-Grundsätzen (FIFO-Verfahren)",
+          "body": "Das Bundesfinanzministerium sieht für jede Wallet und jedes Depot die First-In-First-Out-Methode vor. Eine lückenlose Dokumentation mit Transaktions-Hashes und Zeitstempeln schützt vor Schätzungen durch das Finanzamt bei Betriebsprüfungen."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bundesministerium der Finanzen (BMF) — Einzelfragen zur ertragsteuerlichen Behandlung von virtuellen Währungen",
+          "url": "https://www.bundesfinanzministerium.de",
+          "asOf": "2026-12-05",
+          "jurisdiction": "DE"
+        },
+        {
+          "label": "Einkommensteuergesetz (EStG) § 23 Private Veräußerungsgeschäfte",
+          "url": "https://www.gesetze-im-internet.de/estg/__23.html",
+          "asOf": "2026-12-05",
+          "jurisdiction": "DE"
+        }
+      ],
+      "keywords": [
+        "Krypto Steuern 2026",
+        "Haltefrist 1 Jahr",
+        "§ 23 EStG",
+        "FIFO Krypto",
+        "BMF Krypto"
+      ],
+      "rechnerHref": "/rechner"
+    },
     {
       "slug": "ezb-leitzins-ausblick-liquiditaet-2026-12-04-2226",
       "title": "EZB-Zinsstruktur & Liquidität: Einlagefazilität und Auswirkungen auf Festgeld 2026",

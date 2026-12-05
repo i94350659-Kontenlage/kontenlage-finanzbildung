@@ -1,6 +1,6 @@
 {
   "site": "https://kontolage.de",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "disclaimer": "Die bereitgestellten Inhalte, Rechner und Simulationen auf Kontolage.de dienen ausschließlich der allgemeinen Finanzbildung und neutralen Information. Sie stellen keine individuelle Anlageberatung im Sinne des WpHG, keine Rechtsberatung und keine Steuerberatung im Sinne des Steuerberatungsgesetzes (StBerG) dar. Historische Renditen und steuerliche Modellrechnungen sind keine verlässlichen Indikatoren für zukünftige Entwicklungen.",
   "routes": [
     {
@@ -419,6 +419,10 @@
       "priority": "0.8",
       "sections": [
         {
+          "heading": "Krypto & Digital Assets · 2026-12-05",
+          "body": "Kryptowährungen im Steuerrecht 2026: Haltefrist nach § 23 EStG und MiCA-Regeln: Gewinne aus dem Verkauf von Krypto-Assets bleiben nach 365 Tagen Haltedauer steuerfrei. Wir beleuchten die exakten Nachweispflichten nach FIFO-Methode. (Stand 2026-12-05, 2 Quellen)"
+        },
+        {
           "heading": "Makroökonomie & EZB · 2026-12-04",
           "body": "EZB-Zinsstruktur & Liquidität: Einlagefazilität und Auswirkungen auf Festgeld 2026: Die EZB-Geldpolitik setzt den Rahmen für kurzfristige Sparzinsen und langfristige Anleiherenditen. Eine nüchterne Einordnung nach Art. 127 AEUV. (Stand 2026-12-04, 2 Quellen)"
         },
@@ -634,6 +638,55 @@
           "heading": "Arbeitnehmer · 2026-10-05",
           "body": "Homeoffice- und Pendlerpauschale 2026: Werbungskosten optimal bündeln: Tagespauschale von 6 € bis maximal 1.260 € im Jahr: Wann das Homeoffice greift und wann die Entfernungspauschale angesetzt werden darf. (Stand 2026-10-05, 2 Quellen)"
         }
+      ]
+    },
+    {
+      "path": "/newsletter/krypto-steuerliche-behandlung-bmf-haltefrist-2026-12-05-1175",
+      "type": "newsletter",
+      "slug": "krypto-steuerliche-behandlung-bmf-haltefrist-2026-12-05-1175",
+      "category": "Krypto & Digital Assets",
+      "h1": "Kryptowährungen im Steuerrecht 2026: Haltefrist nach § 23 EStG und MiCA-Regeln",
+      "title": "Kryptowährungen im Steuerrecht 2026: Haltefrist nach § 23 EStG und MiCA-Regeln",
+      "description": "Steuerliche Behandlung von Bitcoin und Digital Assets: Jahresfrist nach § 23 Abs. 1 Satz 1 Nr. 2 EStG, 1.000 € Freigrenze und EuGH-Rechtsprechung.",
+      "teaser": "Gewinne aus dem Verkauf von Krypto-Assets bleiben nach 365 Tagen Haltedauer steuerfrei. Wir beleuchten die exakten Nachweispflichten nach FIFO-Methode.",
+      "intro": "Gewinne aus dem Verkauf von Krypto-Assets bleiben nach 365 Tagen Haltedauer steuerfrei. Wir beleuchten die exakten Nachweispflichten nach FIFO-Methode.",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "readTime": "4 Min.",
+      "tier": "free",
+      "rechner": "/rechner",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "sections": [
+        {
+          "heading": "1. Private Veräußerungsgeschäfte (§ 23 Abs. 1 Nr. 2 EStG)",
+          "body": "Verkäufe von Krypto-Assets innerhalb der einjährigen Spekulationsfrist unterliegen dem persönlichen Einkommensteuersatz (bis 45 % zzgl. SolZ). Ab dem 366. Tag nach dem Anschaffungszeitpunkt ist der gesamte realisierte Gewinn steuerfrei."
+        },
+        {
+          "heading": "2. Nachweisführung nach BMF-Grundsätzen (FIFO-Verfahren)",
+          "body": "Das Bundesfinanzministerium sieht für jede Wallet und jedes Depot die First-In-First-Out-Methode vor. Eine lückenlose Dokumentation mit Transaktions-Hashes und Zeitstempeln schützt vor Schätzungen durch das Finanzamt bei Betriebsprüfungen."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bundesministerium der Finanzen (BMF) — Einzelfragen zur ertragsteuerlichen Behandlung von virtuellen Währungen",
+          "url": "https://www.bundesfinanzministerium.de",
+          "asOf": "2026-12-05",
+          "jurisdiction": "DE"
+        },
+        {
+          "label": "Einkommensteuergesetz (EStG) § 23 Private Veräußerungsgeschäfte",
+          "url": "https://www.gesetze-im-internet.de/estg/__23.html",
+          "asOf": "2026-12-05",
+          "jurisdiction": "DE"
+        }
+      ],
+      "keywords": [
+        "Krypto Steuern 2026",
+        "Haltefrist 1 Jahr",
+        "§ 23 EStG",
+        "FIFO Krypto",
+        "BMF Krypto"
       ]
     },
     {
