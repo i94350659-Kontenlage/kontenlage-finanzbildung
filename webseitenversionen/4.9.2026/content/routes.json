@@ -1,6 +1,6 @@
 {
   "site": "https://kontolage.de",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "disclaimer": "Die bereitgestellten Inhalte, Rechner und Simulationen auf Kontolage.de dienen ausschließlich der allgemeinen Finanzbildung und neutralen Information. Sie stellen keine individuelle Anlageberatung im Sinne des WpHG, keine Rechtsberatung und keine Steuerberatung im Sinne des Steuerberatungsgesetzes (StBerG) dar. Historische Renditen und steuerliche Modellrechnungen sind keine verlässlichen Indikatoren für zukünftige Entwicklungen.",
   "routes": [
     {
@@ -419,6 +419,10 @@
       "priority": "0.8",
       "sections": [
         {
+          "heading": "Makroökonomie & EZB · 2026-12-12",
+          "body": "EZB-Rat: Unabhängigkeit, KI-Risiken und neuer EU-Fiskalrahmen: Während politische Einflussnahme auf Notenbanken zunimmt, warnt die EZB vor KI-bedingten Kryptografie-Risiken und definiert die Rolle der IFIs im neuen Governance-Rahmen. (Stand 2026-12-12, 2 Quellen)"
+        },
+        {
           "heading": "Makroökonomie & EZB · 2026-12-11",
           "body": "EZB-Zinsstruktur & Liquidität: Einlagefazilität und Auswirkungen auf Festgeld 2026: Die EZB-Geldpolitik setzt den Rahmen für kurzfristige Sparzinsen und langfristige Anleiherenditen. Eine nüchterne Einordnung nach Art. 127 AEUV. (Stand 2026-12-11, 2 Quellen)"
         },
@@ -662,6 +666,54 @@
           "heading": "Arbeitnehmer · 2026-10-05",
           "body": "Homeoffice- und Pendlerpauschale 2026: Werbungskosten optimal bündeln: Tagespauschale von 6 € bis maximal 1.260 € im Jahr: Wann das Homeoffice greift und wann die Entfernungspauschale angesetzt werden darf. (Stand 2026-10-05, 2 Quellen)"
         }
+      ]
+    },
+    {
+      "path": "/newsletter/ezb-unabhaengigkeit-ki-risiken-fiskalrahmen-2026",
+      "type": "newsletter",
+      "slug": "ezb-unabhaengigkeit-ki-risiken-fiskalrahmen-2026",
+      "category": "Makroökonomie & EZB",
+      "h1": "EZB-Rat: Unabhängigkeit, KI-Risiken und neuer EU-Fiskalrahmen",
+      "title": "EZB-Rat: Unabhängigkeit, KI-Risiken und neuer EU-Fiskalrahmen",
+      "description": "Analyse der EZB-Signale zu politischer Unabhängigkeit, Bankenaufsicht im KI-Zeitalter und der Rolle unabhängiger Fiskalinstitutionen im EU-Rahmen.",
+      "teaser": "Während politische Einflussnahme auf Notenbanken zunimmt, warnt die EZB vor KI-bedingten Kryptografie-Risiken und definiert die Rolle der IFIs im neuen Governance-Rahmen.",
+      "intro": "Während politische Einflussnahme auf Notenbanken zunimmt, warnt die EZB vor KI-bedingten Kryptografie-Risiken und definiert die Rolle der IFIs im neuen Governance-Rahmen.",
+      "published": "2026-12-12",
+      "updated": "2026-12-12",
+      "readTime": "5 Min.",
+      "tier": "free",
+      "rechner": "/rechner",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "sections": [
+        {
+          "heading": "1. Notenbankunabhängigkeit und politische Interferenzrisiken",
+          "body": "Die aktuellen Signale verdeutlichen ein Spannungsfeld zwischen demokratischer Legitimation und operativer Unabhängigkeit der Zentralbanken. Der Bericht über die Attacke des designierten US-Präsidenten Trump auf die Federal Reserve vor einem Zinsentscheid illustriert das Risiko politischer Einflussnahme auf die Geldpolitik, was die Glaubwürdigkeit der Inflationszielsetzung untergräbt. Im Euroraum stellt Art. 130 AEUV (Vertrag über die Arbeitsweise der Europäischen Union) die Unabhängigkeit der EZB und der nationalen Zentralbanken explizit unter Schutz: Weder die EZB noch ein Mitglied ihrer Entscheidungsgremien dürfen Weisungen von Regierungen oder anderen Institutionen entgegennehmen. Philip R. Lane betonte im Interview mit Le Monde, dass die Vorhersehbarkeit der Geldpolitik essenziell für die Verankerung der Inflationserwartungen bei 2 % sei. Jede perceived political interference erhöht den Risikoprämienaufschlag auf Staatsanleihen (Spread) und verteuert die Refinanzierung der Fiskalpolitik. Die EZB-Ratsmitglieder Elderson und Lane signalisieren geschlossen, dass die operative Autonomie – auch im Bankensektor via SSM (Single Supervisory Mechanism) – nicht verhandelbar ist, um Finanzstabilität gemäß Art. 127 AEUV zu gewährleisten."
+        },
+        {
+          "heading": "2. Neue Aufsichtsrisiken: KI, Kryptografie und Fiskalgovernance",
+          "body": "Frank Elderson hob in seiner Analyse zur Bankenresilienz im Zeitalter von KI hervor, dass generative KI und Quantencomputing existentielle Risiken für die Kryptografie und damit für die Integrität des Zahlungsverkehrs und der Banken-IT darstellen. Die EZB-Bankenaufsicht fordert Institute auf, Stresstests für kryptografische Agilität (Post-Quantum Cryptography) in ihre ICAAP/ILAAP-Prozesse (Internal Capital/Liquidity Adequacy Assessment Process) zu integrieren, um den Anforderungen der CRR II (Verordnung (EU) Nr. 575/2013) an operationelle Resilienz genüge zu tun. Parallel skizziert Lane den nächsten Dekaden des EU-Wirtschaftsgovernance-Rahmens: Die Stärkung Unabhängiger Fiskalinstitutionen (IFIs) – in Deutschland der Stabilitätsrat und der Unabhängige Beirat beim Bundesministerium der Finanzen – soll die Einhaltung der numerischen Fiskalregeln (Schuldenbremse Art. 109 GG, europäischer Stabilitäts- und Wachstumspakt) evidenzbasiert überwachen. Die neue Verordnung (EU) 2024/1263 zur Überwachung der Haushaltsdisziplin verpflichtet Mitgliedstaaten, mittelfristige fiskalisch-strukturelle Pläne vorzulegen, deren Plausibilität durch IFIs validiert wird. Dies schafft ein institutionelles Gegengewicht zu prozyklischer Fiskalpolitik und unterstützt die EZB bei der Erfüllung ihres Primärziels Preisstabilität ohne Fiskaldominanz."
+        }
+      ],
+      "sources": [
+        {
+          "label": "EZB: Frank Elderson – Interview with Milano Finanza",
+          "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261212_1~de.html",
+          "asOf": "2026-12-12",
+          "jurisdiction": "EU"
+        },
+        {
+          "label": "EZB: Philip R. Lane – The next decade of the EU's economic governance framework",
+          "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261212_2~de.html",
+          "asOf": "2026-12-12",
+          "jurisdiction": "EU"
+        }
+      ],
+      "keywords": [
+        "EZB-Unabhängigkeit",
+        "KI-Aufsicht",
+        "Fiskalregeln",
+        "Geldpolitik"
       ]
     },
     {
