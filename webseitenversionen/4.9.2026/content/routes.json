@@ -50,6 +50,16 @@
       "priority": "0.9"
     },
     {
+      "path": "/foerdercheck",
+      "type": "page",
+      "title": "Förder-Check: Staatliche Programme & Altersvorsorgedepot 2027 | Kontolage",
+      "description": "Unabhängiger Parameter-Abgleich möglicher staatlicher Förderprogramme aus offiziellen Quellen (foerderdatenbank.de, KfW, BAFA, BMF) — ohne Produktwerbung und ohne Anlageberatung.",
+      "h1": "Staatlicher Förder-Check",
+      "intro": "Wählen Sie Ihre Parameter aus, um formal passende staatliche Förderprogramme und offizielle Anlaufstellen zu überblicken. Ohne Provision, ohne Empfehlung, lokal im Browser.",
+      "changefreq": "weekly",
+      "priority": "0.9"
+    },
+    {
       "path": "/steuerplaner",
       "type": "page",
       "title": "Steuerplaner Pro 2026: Was-wäre-wenn-Rechner & Posten | Kontolage",
