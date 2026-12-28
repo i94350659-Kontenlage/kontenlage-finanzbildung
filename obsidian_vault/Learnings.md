@@ -25,3 +25,4 @@
 - [2026-12-07] TG:✅ X:⚠️ LI:⚠️ FB:⚠️ IG:⚠️. AI: NVIDIA NIM Gateway (Nemotron Primary). Confidence: 0.92.
 - [2026-12-15] TG:✅ X:⚠️ LI:⚠️ FB:⚠️ IG:⚠️. AI: NVIDIA NIM Gateway (Nemotron Primary). Confidence: 0.92.
 - [2026-12-21] TG:✅ X:⚠️ LI:⚠️ FB:⚠️ IG:⚠️. AI: Requesty Fallback (Gemma 4). Confidence: 0.92.
+- [2026-12-28] TG:⚠️ X:⚠️ LI:⚠️ FB:⚠️ IG:⚠️. AI: static-fallback. Confidence: 0.92.
