@@ -1,6 +1,6 @@
 {
   "site": "https://kontolage.de",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "disclaimer": "Die bereitgestellten Inhalte, Rechner und Simulationen auf Kontolage.de dienen ausschließlich der allgemeinen Finanzbildung und neutralen Information. Sie stellen keine individuelle Anlageberatung im Sinne des WpHG, keine Rechtsberatung und keine Steuerberatung im Sinne des Steuerberatungsgesetzes (StBerG) dar. Historische Renditen und steuerliche Modellrechnungen sind keine verlässlichen Indikatoren für zukünftige Entwicklungen.",
   "routes": [
     {
@@ -429,6 +429,10 @@
       "priority": "0.8",
       "sections": [
         {
+          "heading": "Arbeitnehmer · 2026-12-28",
+          "body": "Fünftelregelung & Abfindung 2026: Steuerprogression glätten nach § 34 EStG: Außerordentliche Einkünfte bei Arbeitsplatzverlust können über die Fünftelregelung rechnerisch auf 5 Jahre gestreckt werden. Eine mathematische Analyse. (Stand 2026-12-28, 2 Quellen)"
+        },
+        {
           "heading": "Makroökonomie & EZB · 2026-12-27",
           "body": "EZB-Zinsstruktur & Liquidität: Einlagefazilität und Auswirkungen auf Festgeld 2026: Die EZB-Geldpolitik setzt den Rahmen für kurzfristige Sparzinsen und langfristige Anleiherenditen. Eine nüchterne Einordnung nach Art. 127 AEUV. (Stand 2026-12-27, 2 Quellen)"
         },
@@ -736,6 +740,55 @@
           "heading": "Arbeitnehmer · 2026-10-05",
           "body": "Homeoffice- und Pendlerpauschale 2026: Werbungskosten optimal bündeln: Tagespauschale von 6 € bis maximal 1.260 € im Jahr: Wann das Homeoffice greift und wann die Entfernungspauschale angesetzt werden darf. (Stand 2026-10-05, 2 Quellen)"
         }
+      ]
+    },
+    {
+      "path": "/newsletter/fuenftelregelung-abfindung-steueroptimierung-2026-12-28-9290",
+      "type": "newsletter",
+      "slug": "fuenftelregelung-abfindung-steueroptimierung-2026-12-28-9290",
+      "category": "Arbeitnehmer",
+      "h1": "Fünftelregelung & Abfindung 2026: Steuerprogression glätten nach § 34 EStG",
+      "title": "Fünftelregelung & Abfindung 2026: Steuerprogression glätten nach § 34 EStG",
+      "description": "Steuerliche Behandlung von Abfindungen: Wie die Fünftelregelung nach § 34 Abs. 1 EStG die Steuerlast dämpft und welche Vorauszahlungen sich lohnen.",
+      "teaser": "Außerordentliche Einkünfte bei Arbeitsplatzverlust können über die Fünftelregelung rechnerisch auf 5 Jahre gestreckt werden. Eine mathematische Analyse.",
+      "intro": "Außerordentliche Einkünfte bei Arbeitsplatzverlust können über die Fünftelregelung rechnerisch auf 5 Jahre gestreckt werden. Eine mathematische Analyse.",
+      "published": "2026-12-28",
+      "updated": "2026-12-28",
+      "readTime": "4 Min.",
+      "tier": "free",
+      "rechner": "/steuerplaner",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "sections": [
+        {
+          "heading": "1. Voraussetzung der Zusammenballung von Einkünften",
+          "body": "Die Fünftelregelung greift nur, wenn die Abfindung zusammen mit den übrigen Jahreseinkünften die regulären Bezüge übersteigt. Eine Verschiebung der Auszahlung in den Januar des Folgejahres kann bei geringerem Folgeeinkommen zehntausende Euro Steuern sparen."
+        },
+        {
+          "heading": "2. Kombination mit Ausgleichszahlungen in die Rentenversicherung (§ 187a SGB VI)",
+          "body": "Wer einen Teil der Abfindung direkt vom Arbeitgeber steuerfrei in die gesetzliche Rentenversicherung einzahlen lässt, mindert die Steuerprogression doppelt und sichert sich abschlagsfreie Rentenansprüche."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Einkommensteuergesetz (EStG) § 34 Außerordentliche Einkünfte",
+          "url": "https://www.gesetze-im-internet.de/estg/__34.html",
+          "asOf": "2026-12-28",
+          "jurisdiction": "DE"
+        },
+        {
+          "label": "Bundesfinanzhof (BFH) Rechtsprechung zu Abfindungen",
+          "url": "https://www.bundesfinanzhof.de",
+          "asOf": "2026-12-28",
+          "jurisdiction": "DE"
+        }
+      ],
+      "keywords": [
+        "Fünftelregelung 2026",
+        "Abfindung Steuern",
+        "§ 34 EStG",
+        "Progressionsglättung",
+        "Steuererklärung Arbeitnehmer"
       ]
     },
     {
